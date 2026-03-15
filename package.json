@@ -1,0 +1,32 @@
+{
+  "name": "doctor-appointment-system",
+  "version": "1.0.0",
+  "description": "Система онлайн-запису до лікаря",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kateryna-paz/doctor-appointment-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kateryna-paz/doctor-appointment-system/issues"
+  },
+  "homepage": "https://github.com/kateryna-paz/doctor-appointment-system#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.3",
+    "globals": "^17.4.0"
+  }
+}
