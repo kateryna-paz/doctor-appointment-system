@@ -2,15 +2,15 @@ const express = require("express");
 const cors = require("cors");
 require("dotenv").config();
 
-const authRoutes = require("./routes/auth");
-const doctorsRoutes = require("./routes/doctors");
+// const authRoutes = require("./routes/auth");
+// const doctorsRoutes = require("./routes/doctors");
 
 const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use("/auth", authRoutes);
-app.use("/doctors", doctorsRoutes);
+// app.use("/auth", authRoutes);
+// app.use("/doctors", doctorsRoutes);
 
 app.get("/health", (req, res) => {
   res.json({ status: "ok", time: new Date() });
